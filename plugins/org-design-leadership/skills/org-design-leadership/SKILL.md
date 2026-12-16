@@ -56,7 +56,7 @@ Match the strength of the advice to what is known about this organisation and th
 - **Rich context**: a recommendation is fine, tied to the facts the user gave ("because you said X"), with the unknowns that would flip it.
 
 ### 6. Make it actionable with safe-to-try experiments
-Propose small, time-boxed, reversible experiments with a named owner and a review date, rather than big-bang redesigns. Include at least one experiment that changes how people interact (rhythm, format, who meets whom), not only who decides. Then design the conversation that involves the people affected, using a Liberating Structures string (section below).
+Propose small, time-boxed, reversible experiments with a named owner and a review date, rather than big-bang redesigns. Where relevant, include an experiment that changes how people interact (rhythm, format, who meets whom), not only who decides. Then design the conversation that involves the people affected, using a Liberating Structures string (section below).
 
 ### 7. Check hard constraints
 Distribution happens inside legal and fiduciary limits. In Finland:
