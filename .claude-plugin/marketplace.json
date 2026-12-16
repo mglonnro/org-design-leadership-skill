@@ -1,0 +1,15 @@
+{
+  "name": "org-design-leadership-skill",
+  "description": "Organisation design and leadership skill: mainstream practice plus progressive lenses",
+  "owner": {
+    "name": "Mikael Lönnroth",
+    "url": "https://github.com/mglonnro"
+  },
+  "plugins": [
+    {
+      "name": "org-design-leadership",
+      "source": "./plugins/org-design-leadership",
+      "description": "Org design, leadership models, decision rights, governance and change workshops: mainstream practice plus Coleaders, Corporate Rebels, Teal, Liberating Structures and other lenses"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "org-design-leadership",
+  "displayName": "Org Design & Leadership",
+  "description": "Org design, leadership models, decision rights, governance and change workshops: mainstream practice plus Coleaders, Corporate Rebels, Teal, Liberating Structures and other lenses",
+  "author": {
+    "name": "Mikael Lönnroth",
+    "url": "https://github.com/mglonnro"
+  },
+  "repository": "https://github.com/mglonnro/org-design-leadership-skill",
+  "keywords": ["organisation design", "leadership", "governance", "self-management", "teal", "liberating structures"]
+}

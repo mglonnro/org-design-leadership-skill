@@ -4,7 +4,7 @@ Thanks for helping improve this skill. It is read by Claude as instructions, so 
 
 ## How to propose a change
 
-1. Create a branch, edit `org-design-leadership/SKILL.md`, open a pull request.
+1. Create a branch, edit `plugins/org-design-leadership/skills/org-design-leadership/SKILL.md`, open a pull request.
 2. Keep one topic per pull request (e.g. "add Sociocracy 3.0 patterns", "fix Yhteistoimintalaki thresholds"), so it can be reviewed and discussed on its own.
 3. Explain in the PR description what changes in Claude's behaviour, and give sources for any new factual claim.
 
