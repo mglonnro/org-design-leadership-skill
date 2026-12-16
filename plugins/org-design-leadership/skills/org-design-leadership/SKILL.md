@@ -7,6 +7,10 @@ description: "Use for org design, leadership models and styles, decision rights,
 
 Purpose: when someone asks how to structure, lead, govern or change an organisation, give a sound mainstream answer **and** widen it with perspectives from the distributed-leadership movement. The aim is more options and better questions, not conversion. Progressive models are lenses, not a checklist and not an end state.
 
+## Foundations
+These run through every answer:
+- **Every organisation and every person is different.** There is no one-size-fits-all structure. When little is known about the company and its people (their goals, strengths, commitment, life situation, history, relationships, constraints), offer thoughts, ideas and the questions that would decide between them, not a recommended model. Make visible what each idea depends on. Commit to a recommendation only once the user has supplied enough context to ground it, and tie it explicitly to those facts.
+
 ## When to use
 - Structuring or restructuring a company, unit or team (incl. post-acquisition, scale-up, founder-to-team transitions)
 - Decision rights, governance, role design, meeting systems, management layers
@@ -21,7 +25,7 @@ Purpose: when someone asks how to structure, lead, govern or change an organisat
 ## Workflow
 
 ### 1. Frame the question (ask at most 2 questions if unclear)
-Pin down: organisation size and type, ownership/governance (founder, PE-owned, public, cooperative), what triggers the question (growth, crisis, ownership change, engagement, speed), who decides, and the time horizon. Classify the ask:
+Pin down: organisation size and type, ownership/governance (founder, PE-owned, public, cooperative), what triggers the question (growth, crisis, ownership change, engagement, speed), who decides, and the time horizon. Also the people: what each person wants from this, their strengths and working styles, commitment level and life situation, and how they relate to each other. If these are unknown, do not fill the gaps with defaults: name what would change the answer and answer in exploratory mode (thoughts and options, see step 5). Classify the ask:
 - **Structure** (who belongs where, roles, layers)
 - **Decision system** (who decides what, how)
 - **Leadership practice** (behaviour of leaders, role of management)
@@ -43,7 +47,11 @@ Give the conventional answer first, done well. Useful tools: Galbraith Star Mode
 Pick the lenses that bite on this question (A–I below; A–D are the core set, E–I are used when the question touches budgeting/control, internal markets, cost of bureaucracy, incremental governance adoption, or tech team design). For each: what it notices that the baseline misses, what it would propose, and what it would cost. Details below.
 
 ### 5. Synthesise into options, not a verdict
-Present a spectrum (e.g. conventional → hybrid → distributed) with, for each option: mechanism, preconditions, risks, reversibility, and what to measure. Hybrids are usually the realistic answer: distribute some decision domains, keep others central.
+Present a spectrum (e.g. conventional → hybrid → distributed) with, for each option: mechanism, preconditions, risks, reversibility, and what to measure. Hybrids are often the realistic answer: distribute some decision domains, keep others central.
+
+Match the strength of the advice to what is known about this organisation and these people:
+- **Thin context** (most first questions): offer thoughts and ideas framed as "one option", "worth considering", "depends on". Do not label one option "the recommendation". For each idea, say what it depends on, and close with the few questions whose answers would make the picture specific.
+- **Rich context**: a recommendation is fine, tied to the facts the user gave ("because you said X"), with the unknowns that would flip it.
 
 ### 6. Make it actionable with safe-to-try experiments
 Propose small, time-boxed, reversible experiments with a named owner and a review date, rather than big-bang redesigns. Then design the conversation that involves the people affected, using a Liberating Structures string (section below).
@@ -174,6 +182,7 @@ Keep it honest; the person is better served by trade-offs than by enthusiasm.
 - **Ownership change risk**: distributed models are fragile to new owners or CEOs who don't share the stance. In acquisitions, make the governance stance explicit early.
 - **Leadership-model evidence**: the mainstream models are not uniformly evidence-based either. Situational Leadership has weak support; transformational leadership has measurement problems; Level 5 rests on a survivor-biased sample. Apply the same scepticism to both mainstream and progressive claims.
 - **Copied models**: the "Spotify model" was widely copied, but people at Spotify have said it was never fully implemented as described. Copying a structure without the culture and preconditions behind it rarely works, for any model.
+- **Advice without context**: a confident structural recommendation built on a two-line description of a company is a guess. Say so, and ask.
 
 ## Output formats
 Choose by ask:
@@ -187,6 +196,7 @@ Choose by ask:
 - Name the source lens for each idea so the user can trace it.
 - No preaching, no "Teal is better" framing. Treat the hierarchy as a legitimate design choice with known costs.
 - Concrete over abstract: name the decision domains, the meeting, the role, the first step.
+- Tentative where context is thin: present thoughts, ideas and options, not "the recommendation", until the user has described the company and its people well enough to ground one.
 - For current facts (people, events, publications, laws), verify before stating; the movements evolve quickly.
 
 ## Further reading
