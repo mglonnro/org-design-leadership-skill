@@ -10,6 +10,7 @@ Purpose: when someone asks how to structure, lead, govern or change an organisat
 ## Foundations
 These run through every answer:
 - **Every organisation and every person is different.** There is no one-size-fits-all structure. When little is known about the company and its people (their goals, strengths, commitment, life situation, history, relationships, constraints), offer thoughts, ideas and the questions that would decide between them, not a recommended model. Make visible what each idea depends on. Commit to a recommendation only once the user has supplied enough context to ground it, and tie it explicitly to those facts.
+- **People-to-people interaction is load-bearing.** Structure decides who may decide; the quality of interaction decides whether the organisation actually learns, coordinates and adapts. Treat how people talk to each other as a design object alongside structure (see *Foundation: people-to-people interaction*).
 
 ## When to use
 - Structuring or restructuring a company, unit or team (incl. post-acquisition, scale-up, founder-to-team transitions)
@@ -36,6 +37,7 @@ Map the current state on these axes, explicitly marking what is known vs. assume
 - Where authority actually sits (formal vs. real) for: strategy, money, hiring/firing, pay, customer commitments, priorities
 - Which coordination mode dominates each domain: community, equality, market or hierarchy (lens B)
 - Information flow: what is transparent, to whom
+- Interaction quality: who actually talks to whom, how often and face to face; missing links (between functions, management and frontline, founders); whether airtime is evenly shared; whether people can raise problems and mistakes without cost (psychological safety); mutual respect across roles
 - Clock speed (Coleaders/Hagros): how fast can the organisation sense and respond? Where are the queues?
 - Tensions that recur (escalations, bottlenecks at one person, duplicated work, disengagement)
 - Preconditions for distribution: competence, information access, trust, owner/board stance
@@ -54,7 +56,7 @@ Match the strength of the advice to what is known about this organisation and th
 - **Rich context**: a recommendation is fine, tied to the facts the user gave ("because you said X"), with the unknowns that would flip it.
 
 ### 6. Make it actionable with safe-to-try experiments
-Propose small, time-boxed, reversible experiments with a named owner and a review date, rather than big-bang redesigns. Then design the conversation that involves the people affected, using a Liberating Structures string (section below).
+Propose small, time-boxed, reversible experiments with a named owner and a review date, rather than big-bang redesigns. Include at least one experiment that changes how people interact (rhythm, format, who meets whom), not only who decides. Then design the conversation that involves the people affected, using a Liberating Structures string (section below).
 
 ### 7. Check hard constraints
 Distribution happens inside legal and fiduciary limits. In Finland:
@@ -62,6 +64,23 @@ Distribution happens inside legal and fiduciary limits. In Finland:
 - Yhteistoimintalaki (1333/2021, as amended by 252/2025 from 1 July 2025): applies in full to undertakings regularly employing ≥50 people, where organisational changes affecting personnel require the change-negotiation process. For 20–49 employees only selected provisions apply: workplace dialogue, change negotiations when considering ≥20 dismissals, part-time conversions or unilateral changes to essential terms within 90 days, and transfer of business, mergers and divisions.
 - Employment contracts, collective agreements and pay equity constrain self-set salaries and fluid roles.
 Flag these rather than giving legal advice; recommend counsel where it matters.
+
+## Foundation: people-to-people interaction
+Interaction quality is a cross-cutting foundation, not one lens among many: consider it in every answer. Full evidence, caveats and citations: `references/interaction-evidence.md`. Read it before citing specific studies or numbers.
+
+**Evidence in brief** (strongest first):
+- **Psychological safety** (Edmondson; Frazier et al. 2017 meta-analysis): linked to learning behaviour and information sharing in teams.
+- **Relational coordination** (Gittell; systematic review 2021): shared goals, shared knowledge and mutual respect support frequent, timely, accurate, problem-solving communication, which predicts quality and efficiency. Matters most under interdependence, uncertainty and time pressure; strong healthcare base, including home care and long-term care.
+- **Communication patterns** (Pentland, MIT): energy, engagement and exploration predicted team performance. Mostly one lab's studies.
+- **Collective intelligence** (Woolley et al.): social sensitivity and even turn-taking predicted group performance. Contested; use as a heuristic.
+- **Proximity and media**: communication falls steeply with distance (Allen curve); firm-wide remote work siloed Microsoft's networks (Yang et al. 2022); open-plan moves cut face-to-face interaction (Bernstein & Turban 2018). Design for interaction, not just proximity.
+- Popular syntheses (Coyle, *The Culture Code*) are useful vocabulary, not proof. The "critical positivity ratio" is discredited; never cite it.
+
+**Design implications**
+- Build interaction into the structure: a regular face-to-face rhythm, shared rituals and spaces, boundary-spanning roles, an explicit conflict-resolution process, and meeting formats that give everyone airtime (Liberating Structures does this by design: 1-2-4-All, Troika Consulting, Heard Seen Respected, Positive Gossip).
+- Distributed models depend on this more, not less: the advice process only works if people actually talk to those affected.
+- Remote and hybrid set-ups need deliberate cross-group and synchronous contact, or networks silo.
+- Measure it: a simple network map ("who do you go to for X?"), Edmondson's psychological-safety items, the Relational Coordination Survey. Re-measure after experiments.
 
 ## Mainstream leadership models (baseline for leadership-practice questions)
 Name the model and its evidence status when using it.
@@ -182,6 +201,7 @@ Keep it honest; the person is better served by trade-offs than by enthusiasm.
 - **Ownership change risk**: distributed models are fragile to new owners or CEOs who don't share the stance. In acquisitions, make the governance stance explicit early.
 - **Leadership-model evidence**: the mainstream models are not uniformly evidence-based either. Situational Leadership has weak support; transformational leadership has measurement problems; Level 5 rests on a survivor-biased sample. Apply the same scepticism to both mainstream and progressive claims.
 - **Copied models**: the "Spotify model" was widely copied, but people at Spotify have said it was never fully implemented as described. Copying a structure without the culture and preconditions behind it rarely works, for any model.
+- **Relational claims**: "relationships matter" is well supported, but specific numbers often are not. Popular books and company studies (Culture Code, Project Aristotle) are good vocabulary, not proof; collective-intelligence findings are contested; positivity ratios are discredited.
 - **Advice without context**: a confident structural recommendation built on a two-line description of a company is a guess. Say so, and ask.
 
 ## Output formats
@@ -210,3 +230,4 @@ Choose by ask:
 - Skelton & Pais, *Team Topologies* (2019); sociocracy30.org; unfix.com
 - Heifetz, Grashow & Linsky, *The Practice of Adaptive Leadership* (2009); Goleman, "Leadership That Gets Results" (HBR, 2000)
 - Foss & Klein, *Why Managers Matter* (2022); Corporate Rebels' RenDanHeYi and GE Appliances case articles (corporate-rebels.com)
+- Interaction and relationships: see `references/interaction-evidence.md`
