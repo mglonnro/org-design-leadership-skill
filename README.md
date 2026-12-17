@@ -1,14 +1,6 @@
 # org-design-leadership: a Claude skill
 
-A Claude skill for organisation design and leadership questions. It gives the mainstream answer (Galbraith, Mintzberg, RACI/RAPID, Kotter, the established leadership models) and then widens it with progressive lenses:
-
-- **Coleaders** (Finland): coleadership and distributed leadership, organisational clock speed
-- **Corporate Rebels**: four ways of coordinating, the 8 trends of progressive workplaces
-- **Teal** (Laloux), Holacracy, Sociocracy 3.0
-- **Liberating Structures**: for running the redesign conversation itself
-- **Beyond Budgeting**, Haier's **RenDanHeYi**, **Humanocracy**, **Team Topologies**, **unFIX**
-
-It also covers ownership transitions (buyouts, succession, boards), Finnish legal constraints, and a critical stance on the evidence for every model, mainstream and progressive alike.
+A Claude skill for organisation design and leadership questions. It does one thing: it reminds Claude to look beyond mainstream management thinking as well, at approaches such as Coleaders, Corporate Rebels, Teal, Sociocracy 3.0, Liberating Structures, Beyond Budgeting, RenDanHeYi and Humanocracy. There are deliberately no steps, workflows or templates.
 
 ## Install
 
@@ -44,4 +36,4 @@ The plugin has no `version` field on purpose, so installs track the latest commi
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Short version: one change per branch and pull request, keep the frontmatter intact, name the source lens for every idea, and verify factual claims before adding them.
+See [CONTRIBUTING.md](CONTRIBUTING.md). Short version: one change per branch and pull request, keep the frontmatter intact, and keep the skill short.
